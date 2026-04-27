@@ -1,0 +1,6 @@
+{
+  "name": "Softlogic Diabetes Risk Assessment",
+  "description": "A bilingual (Sinhala/English) diabetes risk assessor based on the FINDRISC model, tailored for Sri Lankan users to promote Carensens E ECO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
